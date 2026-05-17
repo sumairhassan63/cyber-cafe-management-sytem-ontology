@@ -1,0 +1,766 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns="http://www.semanticweb.org/sumair/ontologies/2026/3/untitled-ontology-16/"
+     xml:base="http://www.semanticweb.org/sumair/ontologies/2026/3/untitled-ontology-16/"
+     xmlns:gr="http://purl.org/goodrelations/v1#"
+     xmlns:owl="http://www.w3.org/2002/07/owl#"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:ssn="http://www.w3.org/ns/ssn/"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:foaf="http://xmlns.com/foaf/0.1/"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+     xmlns:time="http://www.w3.org/2006/time#"
+     xmlns:dolce="http://www.loa-cnr.it/ontologies/DOLCE-Lite.owl#"
+     xmlns:schema="https://schema.org/"
+     xmlns:schema1="http://schema.org/"
+     xmlns:untitled-ontology-16="http://www.semanticweb.org/sumair/ontologies/2026/3/untitled-ontology-16#">
+    <owl:Ontology rdf:about="http://www.semanticweb.org/sumair/ontologies/2026/3/untitled-ontology-16"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Object Properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://schema.org/hasCredential -->
+
+    <owl:ObjectProperty rdf:about="http://schema.org/hasCredential">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/sumair/ontologies/2026/3/untitled-ontology-16#Customer"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/sumair/ontologies/2026/3/untitled-ontology-16#Account"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/sumair/ontologies/2026/3/untitled-ontology-16#connectedToRouter -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/sumair/ontologies/2026/3/untitled-ontology-16#connectedToRouter">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/sumair/ontologies/2026/3/untitled-ontology-16#DesktopComputer"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/sumair/ontologies/2026/3/untitled-ontology-16#Laptop"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/sumair/ontologies/2026/3/untitled-ontology-16#Router"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/sumair/ontologies/2026/3/untitled-ontology-16#containsDevice -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/sumair/ontologies/2026/3/untitled-ontology-16#containsDevice">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/sumair/ontologies/2026/3/untitled-ontology-16#Room"/>
+        <rdfs:range rdf:resource="http://www.w3.org/ns/ssn/Device"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/sumair/ontologies/2026/3/untitled-ontology-16#hasManager -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/sumair/ontologies/2026/3/untitled-ontology-16#hasManager">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/sumair/ontologies/2026/3/untitled-ontology-16#Room"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/sumair/ontologies/2026/3/untitled-ontology-16#Manager"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/sumair/ontologies/2026/3/untitled-ontology-16#hasRoom -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/sumair/ontologies/2026/3/untitled-ontology-16#hasRoom">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/sumair/ontologies/2026/3/untitled-ontology-16#CyberCafe"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/sumair/ontologies/2026/3/untitled-ontology-16#Room"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/sumair/ontologies/2026/3/untitled-ontology-16#managedBy -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/sumair/ontologies/2026/3/untitled-ontology-16#managedBy">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/sumair/ontologies/2026/3/untitled-ontology-16#Customer"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/sumair/ontologies/2026/3/untitled-ontology-16#Manager"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/sumair/ontologies/2026/3/untitled-ontology-16#supportedByServer -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/sumair/ontologies/2026/3/untitled-ontology-16#supportedByServer">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/sumair/ontologies/2026/3/untitled-ontology-16#Room"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/sumair/ontologies/2026/3/untitled-ontology-16#Server"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/sumair/ontologies/2026/3/untitled-ontology-16#usesDevice -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/sumair/ontologies/2026/3/untitled-ontology-16#usesDevice">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/sumair/ontologies/2026/3/untitled-ontology-16#Customer"/>
+        <rdfs:range rdf:resource="http://www.w3.org/ns/ssn/Device"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Data properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://schema.org/brand -->
+
+    <owl:DatatypeProperty rdf:about="http://schema.org/brand">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/sumair/ontologies/2026/3/untitled-ontology-16#DesktopComputer"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/sumair/ontologies/2026/3/untitled-ontology-16#Laptop"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/sumair/ontologies/2026/3/untitled-ontology-16#Router"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/sumair/ontologies/2026/3/untitled-ontology-16#Server"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://schema.org/identifier -->
+
+    <owl:DatatypeProperty rdf:about="http://schema.org/identifier">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/sumair/ontologies/2026/3/untitled-ontology-16#Customer"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/sumair/ontologies/2026/3/untitled-ontology-16#DesktopComputer"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/sumair/ontologies/2026/3/untitled-ontology-16#Laptop"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/sumair/ontologies/2026/3/untitled-ontology-16#Manager"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/sumair/ontologies/2026/3/untitled-ontology-16#Room"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/sumair/ontologies/2026/3/untitled-ontology-16#Router"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/sumair/ontologies/2026/3/untitled-ontology-16#Server"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/sumair/ontologies/2026/3/untitled-ontology-16#OS -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/sumair/ontologies/2026/3/untitled-ontology-16#OS">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/sumair/ontologies/2026/3/untitled-ontology-16#DesktopComputer"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/sumair/ontologies/2026/3/untitled-ontology-16#Laptop"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/sumair/ontologies/2026/3/untitled-ontology-16#Server"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/sumair/ontologies/2026/3/untitled-ontology-16#RAM -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/sumair/ontologies/2026/3/untitled-ontology-16#RAM">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/sumair/ontologies/2026/3/untitled-ontology-16#DesktopComputer"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/sumair/ontologies/2026/3/untitled-ontology-16#Laptop"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/sumair/ontologies/2026/3/untitled-ontology-16#Server"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#byte"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/sumair/ontologies/2026/3/untitled-ontology-16#bandwidth -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/sumair/ontologies/2026/3/untitled-ontology-16#bandwidth">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/sumair/ontologies/2026/3/untitled-ontology-16#Router"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/sumair/ontologies/2026/3/untitled-ontology-16#capacity -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/sumair/ontologies/2026/3/untitled-ontology-16#capacity">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/sumair/ontologies/2026/3/untitled-ontology-16#Room"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/sumair/ontologies/2026/3/untitled-ontology-16#ipAddress -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/sumair/ontologies/2026/3/untitled-ontology-16#ipAddress">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/sumair/ontologies/2026/3/untitled-ontology-16#DesktopComputer"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/sumair/ontologies/2026/3/untitled-ontology-16#Laptop"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/sumair/ontologies/2026/3/untitled-ontology-16#Router"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/sumair/ontologies/2026/3/untitled-ontology-16#Server"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/sumair/ontologies/2026/3/untitled-ontology-16#numberOfPorts -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/sumair/ontologies/2026/3/untitled-ontology-16#numberOfPorts">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/sumair/ontologies/2026/3/untitled-ontology-16#Router"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/sumair/ontologies/2026/3/untitled-ontology-16#password -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/sumair/ontologies/2026/3/untitled-ontology-16#password">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/sumair/ontologies/2026/3/untitled-ontology-16#Account"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/sumair/ontologies/2026/3/untitled-ontology-16#storage -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/sumair/ontologies/2026/3/untitled-ontology-16#storage">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/sumair/ontologies/2026/3/untitled-ontology-16#DesktopComputer"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/sumair/ontologies/2026/3/untitled-ontology-16#Laptop"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/sumair/ontologies/2026/3/untitled-ontology-16#Server"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#byte"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://xmlns.com/foaf/0.1/accountName -->
+
+    <owl:DatatypeProperty rdf:about="http://xmlns.com/foaf/0.1/accountName">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/sumair/ontologies/2026/3/untitled-ontology-16#Account"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://xmlns.com/foaf/0.1/givenName -->
+
+    <owl:DatatypeProperty rdf:about="http://xmlns.com/foaf/0.1/givenName">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/sumair/ontologies/2026/3/untitled-ontology-16#Customer"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/sumair/ontologies/2026/3/untitled-ontology-16#Manager"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://xmlns.com/foaf/0.1/name -->
+
+    <owl:DatatypeProperty rdf:about="http://xmlns.com/foaf/0.1/name">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/sumair/ontologies/2026/3/untitled-ontology-16#CyberCafe"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Classes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/sumair/ontologies/2026/3/untitled-ontology-16#Account -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/sumair/ontologies/2026/3/untitled-ontology-16#Account">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/sumair/ontologies/2026/3/untitled-ontology-16#password"/>
+                <owl:someValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://xmlns.com/foaf/0.1/accountName"/>
+                <owl:someValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/sumair/ontologies/2026/3/untitled-ontology-16#Customer -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/sumair/ontologies/2026/3/untitled-ontology-16#Customer">
+        <owl:equivalentClass>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://schema.org/hasCredential"/>
+                <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+                <owl:onClass rdf:resource="http://www.semanticweb.org/sumair/ontologies/2026/3/untitled-ontology-16#Account"/>
+            </owl:Restriction>
+        </owl:equivalentClass>
+        <rdfs:subClassOf rdf:resource="http://xmlns.com/foaf/0.1/Person"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/sumair/ontologies/2026/3/untitled-ontology-16#password"/>
+                <owl:someValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://xmlns.com/foaf/0.1/accountName"/>
+                <owl:someValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://schema.org/identifier"/>
+                <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+                <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://xmlns.com/foaf/0.1/givenName"/>
+                <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+                <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/sumair/ontologies/2026/3/untitled-ontology-16#CyberCafe -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/sumair/ontologies/2026/3/untitled-ontology-16#CyberCafe">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://xmlns.com/foaf/0.1/name"/>
+                <owl:someValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/sumair/ontologies/2026/3/untitled-ontology-16#DesktopComputer -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/sumair/ontologies/2026/3/untitled-ontology-16#DesktopComputer">
+        <owl:equivalentClass>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/sumair/ontologies/2026/3/untitled-ontology-16#connectedToRouter"/>
+                <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+                <owl:onClass rdf:resource="http://www.semanticweb.org/sumair/ontologies/2026/3/untitled-ontology-16#Router"/>
+            </owl:Restriction>
+        </owl:equivalentClass>
+        <owl:equivalentClass>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/sumair/ontologies/2026/3/untitled-ontology-16#usesDevice"/>
+                <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">5</owl:maxQualifiedCardinality>
+                <owl:onClass rdf:resource="http://www.semanticweb.org/sumair/ontologies/2026/3/untitled-ontology-16#Customer"/>
+            </owl:Restriction>
+        </owl:equivalentClass>
+        <rdfs:subClassOf rdf:resource="http://www.w3.org/ns/ssn/Device"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/sumair/ontologies/2026/3/untitled-ontology-16#OS"/>
+                <owl:someValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/sumair/ontologies/2026/3/untitled-ontology-16#RAM"/>
+                <owl:someValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/sumair/ontologies/2026/3/untitled-ontology-16#storage"/>
+                <owl:someValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://schema.org/brand"/>
+                <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+                <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/sumair/ontologies/2026/3/untitled-ontology-16#ipAddress"/>
+                <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+                <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://xmlns.com/foaf/0.1/name"/>
+                <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+                <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/sumair/ontologies/2026/3/untitled-ontology-16#Laptop -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/sumair/ontologies/2026/3/untitled-ontology-16#Laptop">
+        <owl:equivalentClass>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/sumair/ontologies/2026/3/untitled-ontology-16#connectedToRouter"/>
+                <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+                <owl:onClass rdf:resource="http://www.semanticweb.org/sumair/ontologies/2026/3/untitled-ontology-16#Router"/>
+            </owl:Restriction>
+        </owl:equivalentClass>
+        <owl:equivalentClass>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/sumair/ontologies/2026/3/untitled-ontology-16#usesDevice"/>
+                <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">5</owl:maxQualifiedCardinality>
+                <owl:onClass rdf:resource="http://www.semanticweb.org/sumair/ontologies/2026/3/untitled-ontology-16#Customer"/>
+            </owl:Restriction>
+        </owl:equivalentClass>
+        <rdfs:subClassOf rdf:resource="http://www.w3.org/ns/ssn/Device"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/sumair/ontologies/2026/3/untitled-ontology-16#OS"/>
+                <owl:someValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/sumair/ontologies/2026/3/untitled-ontology-16#RAM"/>
+                <owl:someValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/sumair/ontologies/2026/3/untitled-ontology-16#storage"/>
+                <owl:someValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://schema.org/brand"/>
+                <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+                <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/sumair/ontologies/2026/3/untitled-ontology-16#ipAddress"/>
+                <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+                <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://xmlns.com/foaf/0.1/name"/>
+                <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+                <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/sumair/ontologies/2026/3/untitled-ontology-16#Manager -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/sumair/ontologies/2026/3/untitled-ontology-16#Manager">
+        <rdfs:subClassOf rdf:resource="http://xmlns.com/foaf/0.1/Person"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://schema.org/identifier"/>
+                <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+                <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://xmlns.com/foaf/0.1/givenName"/>
+                <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+                <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/sumair/ontologies/2026/3/untitled-ontology-16#Room -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/sumair/ontologies/2026/3/untitled-ontology-16#Room">
+        <owl:equivalentClass>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/sumair/ontologies/2026/3/untitled-ontology-16#connectedToRouter"/>
+                <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+                <owl:onClass rdf:resource="http://www.semanticweb.org/sumair/ontologies/2026/3/untitled-ontology-16#Router"/>
+            </owl:Restriction>
+        </owl:equivalentClass>
+        <owl:equivalentClass>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/sumair/ontologies/2026/3/untitled-ontology-16#hasManager"/>
+                <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+                <owl:onClass rdf:resource="http://www.semanticweb.org/sumair/ontologies/2026/3/untitled-ontology-16#Manager"/>
+            </owl:Restriction>
+        </owl:equivalentClass>
+        <owl:equivalentClass>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/sumair/ontologies/2026/3/untitled-ontology-16#supportedByServer"/>
+                <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+                <owl:onClass rdf:resource="http://www.semanticweb.org/sumair/ontologies/2026/3/untitled-ontology-16#Server"/>
+            </owl:Restriction>
+        </owl:equivalentClass>
+        <owl:equivalentClass>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/sumair/ontologies/2026/3/untitled-ontology-16#containsDevice"/>
+                <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">25</owl:maxQualifiedCardinality>
+                <owl:onClass rdf:resource="http://www.semanticweb.org/sumair/ontologies/2026/3/untitled-ontology-16#DesktopComputer"/>
+            </owl:Restriction>
+        </owl:equivalentClass>
+        <owl:equivalentClass>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/sumair/ontologies/2026/3/untitled-ontology-16#containsDevice"/>
+                <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">25</owl:maxQualifiedCardinality>
+                <owl:onClass rdf:resource="http://www.semanticweb.org/sumair/ontologies/2026/3/untitled-ontology-16#Laptop"/>
+            </owl:Restriction>
+        </owl:equivalentClass>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/sumair/ontologies/2026/3/untitled-ontology-16#Router -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/sumair/ontologies/2026/3/untitled-ontology-16#Router">
+        <rdfs:subClassOf rdf:resource="http://www.w3.org/ns/ssn/Device"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/sumair/ontologies/2026/3/untitled-ontology-16#bandwidth"/>
+                <owl:someValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/sumair/ontologies/2026/3/untitled-ontology-16#password"/>
+                <owl:someValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://schema.org/brand"/>
+                <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+                <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/sumair/ontologies/2026/3/untitled-ontology-16#ipAddress"/>
+                <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+                <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/sumair/ontologies/2026/3/untitled-ontology-16#numberOfPorts"/>
+                <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">24</owl:qualifiedCardinality>
+                <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/sumair/ontologies/2026/3/untitled-ontology-16#Server -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/sumair/ontologies/2026/3/untitled-ontology-16#Server">
+        <rdfs:subClassOf rdf:resource="http://www.w3.org/ns/ssn/Device"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/sumair/ontologies/2026/3/untitled-ontology-16#OS"/>
+                <owl:someValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/sumair/ontologies/2026/3/untitled-ontology-16#RAM"/>
+                <owl:someValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/sumair/ontologies/2026/3/untitled-ontology-16#storage"/>
+                <owl:someValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://schema.org/brand"/>
+                <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+                <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/sumair/ontologies/2026/3/untitled-ontology-16#ipAddress"/>
+                <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+                <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://xmlns.com/foaf/0.1/name"/>
+                <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+                <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/sumair/ontologies/2026/3/untitled-ontology-16#capacity"/>
+                <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">50</owl:maxQualifiedCardinality>
+                <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- http://www.w3.org/ns/ssn/Device -->
+
+    <owl:Class rdf:about="http://www.w3.org/ns/ssn/Device"/>
+    
+
+
+    <!-- http://xmlns.com/foaf/0.1/Person -->
+
+    <owl:Class rdf:about="http://xmlns.com/foaf/0.1/Person"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Individuals
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/sumair/ontologies/2026/3/untitled-ontology-16#DC1 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sumair/ontologies/2026/3/untitled-ontology-16#DC1">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sumair/ontologies/2026/3/untitled-ontology-16#DesktopComputer"/>
+        <untitled-ontology-16:connectedToRouter rdf:resource="http://www.semanticweb.org/sumair/ontologies/2026/3/untitled-ontology-16#Router1"/>
+        <untitled-ontology-16:supportedByServer rdf:resource="http://www.semanticweb.org/sumair/ontologies/2026/3/untitled-ontology-16#Server1"/>
+        <schema1:brand>DELL</schema1:brand>
+        <untitled-ontology-16:OS>Windows</untitled-ontology-16:OS>
+        <untitled-ontology-16:RAM rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">128</untitled-ontology-16:RAM>
+        <untitled-ontology-16:ipAddress>192.168.0.2</untitled-ontology-16:ipAddress>
+        <untitled-ontology-16:storage>500 GB</untitled-ontology-16:storage>
+        <foaf:name>DELL1</foaf:name>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sumair/ontologies/2026/3/untitled-ontology-16#LT1 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sumair/ontologies/2026/3/untitled-ontology-16#LT1">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sumair/ontologies/2026/3/untitled-ontology-16#Laptop"/>
+        <untitled-ontology-16:connectedToRouter rdf:resource="http://www.semanticweb.org/sumair/ontologies/2026/3/untitled-ontology-16#Router1"/>
+        <untitled-ontology-16:supportedByServer rdf:resource="http://www.semanticweb.org/sumair/ontologies/2026/3/untitled-ontology-16#Server1"/>
+        <schema1:brand>HP</schema1:brand>
+        <untitled-ontology-16:OS>Linux</untitled-ontology-16:OS>
+        <untitled-ontology-16:RAM rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">128</untitled-ontology-16:RAM>
+        <untitled-ontology-16:ipAddress>192.168.0.3</untitled-ontology-16:ipAddress>
+        <untitled-ontology-16:storage>100 GB</untitled-ontology-16:storage>
+        <foaf:name>HP1</foaf:name>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sumair/ontologies/2026/3/untitled-ontology-16#Room1 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sumair/ontologies/2026/3/untitled-ontology-16#Room1">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sumair/ontologies/2026/3/untitled-ontology-16#Room"/>
+        <untitled-ontology-16:containsDevice rdf:resource="http://www.semanticweb.org/sumair/ontologies/2026/3/untitled-ontology-16#DC1"/>
+        <untitled-ontology-16:containsDevice rdf:resource="http://www.semanticweb.org/sumair/ontologies/2026/3/untitled-ontology-16#LT1"/>
+        <untitled-ontology-16:containsDevice rdf:resource="http://www.semanticweb.org/sumair/ontologies/2026/3/untitled-ontology-16#Router1"/>
+        <untitled-ontology-16:managedBy rdf:resource="http://www.semanticweb.org/sumair/ontologies/2026/3/untitled-ontology-16#Sumair"/>
+        <untitled-ontology-16:supportedByServer rdf:resource="http://www.semanticweb.org/sumair/ontologies/2026/3/untitled-ontology-16#Server1"/>
+        <schema1:identifier rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">1</schema1:identifier>
+        <untitled-ontology-16:capacity rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">50</untitled-ontology-16:capacity>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sumair/ontologies/2026/3/untitled-ontology-16#Router1 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sumair/ontologies/2026/3/untitled-ontology-16#Router1">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sumair/ontologies/2026/3/untitled-ontology-16#Router"/>
+        <schema1:brand>Storm Fiber</schema1:brand>
+        <untitled-ontology-16:bandwidth>2MB/s</untitled-ontology-16:bandwidth>
+        <untitled-ontology-16:ipAddress>192.168.0.1</untitled-ontology-16:ipAddress>
+        <untitled-ontology-16:numberOfPorts rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">24</untitled-ontology-16:numberOfPorts>
+        <untitled-ontology-16:password rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">11223450</untitled-ontology-16:password>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sumair/ontologies/2026/3/untitled-ontology-16#Server1 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sumair/ontologies/2026/3/untitled-ontology-16#Server1">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sumair/ontologies/2026/3/untitled-ontology-16#Server"/>
+        <schema1:brand>HP</schema1:brand>
+        <untitled-ontology-16:OS>Linux</untitled-ontology-16:OS>
+        <untitled-ontology-16:RAM>500 GB</untitled-ontology-16:RAM>
+        <untitled-ontology-16:capacity rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">50</untitled-ontology-16:capacity>
+        <untitled-ontology-16:ipAddress>192.168.0.4</untitled-ontology-16:ipAddress>
+        <untitled-ontology-16:storage>10 TB</untitled-ontology-16:storage>
+        <foaf:name>HPServer</foaf:name>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sumair/ontologies/2026/3/untitled-ontology-16#Sohaib -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sumair/ontologies/2026/3/untitled-ontology-16#Sohaib">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sumair/ontologies/2026/3/untitled-ontology-16#Customer"/>
+        <schema1:hasCredential rdf:resource="http://www.semanticweb.org/sumair/ontologies/2026/3/untitled-ontology-16#SohaibAcnt"/>
+        <untitled-ontology-16:hasManager rdf:resource="http://www.semanticweb.org/sumair/ontologies/2026/3/untitled-ontology-16#Sumair"/>
+        <untitled-ontology-16:hasRoom rdf:resource="http://www.semanticweb.org/sumair/ontologies/2026/3/untitled-ontology-16#Room1"/>
+        <untitled-ontology-16:usesDevice rdf:resource="http://www.semanticweb.org/sumair/ontologies/2026/3/untitled-ontology-16#DC1"/>
+        <untitled-ontology-16:usesDevice rdf:resource="http://www.semanticweb.org/sumair/ontologies/2026/3/untitled-ontology-16#Router1"/>
+        <untitled-ontology-16:usesDevice rdf:resource="http://www.semanticweb.org/sumair/ontologies/2026/3/untitled-ontology-16#Server1"/>
+        <schema1:identifier rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">2040</schema1:identifier>
+        <untitled-ontology-16:password>soh@ibhassan</untitled-ontology-16:password>
+        <foaf:accountName>sohaibuser</foaf:accountName>
+        <foaf:givenName>Sohaib Hassan</foaf:givenName>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sumair/ontologies/2026/3/untitled-ontology-16#SohaibAcnt -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sumair/ontologies/2026/3/untitled-ontology-16#SohaibAcnt">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sumair/ontologies/2026/3/untitled-ontology-16#Account"/>
+        <untitled-ontology-16:password>soh@ibhassan</untitled-ontology-16:password>
+        <foaf:accountName>sohaibuser</foaf:accountName>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sumair/ontologies/2026/3/untitled-ontology-16#Sumair -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sumair/ontologies/2026/3/untitled-ontology-16#Sumair">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sumair/ontologies/2026/3/untitled-ontology-16#Manager"/>
+        <untitled-ontology-16:hasRoom rdf:resource="http://www.semanticweb.org/sumair/ontologies/2026/3/untitled-ontology-16#Room1"/>
+        <schema1:identifier rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">2940</schema1:identifier>
+        <foaf:givenName>Sumair Hassan</foaf:givenName>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sumair/ontologies/2026/3/untitled-ontology-16#Tech_Space -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sumair/ontologies/2026/3/untitled-ontology-16#Tech_Space">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sumair/ontologies/2026/3/untitled-ontology-16#CyberCafe"/>
+        <untitled-ontology-16:hasRoom rdf:resource="http://www.semanticweb.org/sumair/ontologies/2026/3/untitled-ontology-16#Room1"/>
+        <foaf:name>Tech Space</foaf:name>
+    </owl:NamedIndividual>
+</rdf:RDF>
+
+
+
+<!-- Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi -->
+
